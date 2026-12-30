@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="t"><title id="t">The closer the obstacle, the stronger the vibration: over 60 off, up to 60 low, up to 30 medium, up to 20 constant.</title>
+<style>.p{animation-iteration-count:infinite;animation-timing-function:step-end}.a{animation-duration:.6s}.b{animation-duration:.3s}@keyframes q{0%{opacity:1}33%{opacity:.12}}.a{animation-name:r}.b{animation-name:q}@keyframes r{0%{opacity:1}17%{opacity:.12}}@media(prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="1200" height="430" rx="20" fill="#0d1424"/>
+<text x="48" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#f8fafc">The closer the obstacle, the stronger the vibration</text>
+<text x="48" y="100" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#94a3b8">Distance in front of the cane, felt as a rhythm on the hand</text>
+<rect x="48" y="132" width="264" height="250" rx="14" fill="#131d33"/>
+<rect x="156" y="188" width="48" height="48" rx="10" fill="#0d1424" stroke="#64748b" stroke-width="3"/><circle cx="180" cy="212" r="8" fill="#64748b"/>
+<path d="M70 290H290" stroke="#2a3754" stroke-width="4" stroke-linecap="round"/><path d="M70 290H281" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><rect x="278" y="275" width="12" height="30" rx="3" fill="#e2e8f0"/>
+<text x="70" y="336" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f8fafc">Off</text><text x="70" y="363" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Over 60</text>
+<rect x="328" y="132" width="264" height="250" rx="14" fill="#131d33"/>
+<g class="p a" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"><path d="M420 186q-14 26 0 52M500 186q14 26 0 52"/><path d="M400 174q-22 38 0 76M520 174q22 38 0 76" opacity=".55"/></g>
+<rect x="436" y="188" width="48" height="48" rx="10" fill="#0d1424" stroke="#38bdf8" stroke-width="3"/><circle cx="460" cy="212" r="8" fill="#38bdf8"/>
+<path d="M350 290H570" stroke="#2a3754" stroke-width="4" stroke-linecap="round"/><path d="M350 290H513" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/><rect x="510" y="275" width="12" height="30" rx="3" fill="#e2e8f0"/>
+<text x="350" y="336" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f8fafc">Low</text><text x="350" y="363" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Up to 60</text>
+<rect x="608" y="132" width="264" height="250" rx="14" fill="#131d33"/>
+<g class="p b" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"><path d="M700 186q-14 26 0 52M780 186q14 26 0 52"/><path d="M680 174q-22 38 0 76M800 174q22 38 0 76" opacity=".55"/></g>
+<rect x="716" y="188" width="48" height="48" rx="10" fill="#0d1424" stroke="#fbbf24" stroke-width="3"/><circle cx="740" cy="212" r="8" fill="#fbbf24"/>
+<path d="M630 290H850" stroke="#2a3754" stroke-width="4" stroke-linecap="round"/><path d="M630 290H720" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><rect x="717" y="275" width="12" height="30" rx="3" fill="#e2e8f0"/>
+<text x="630" y="336" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f8fafc">Medium</text><text x="630" y="363" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Up to 30</text>
+<rect x="888" y="132" width="264" height="250" rx="14" fill="#131d33"/>
+<g fill="none" stroke="#fb7185" stroke-width="4" stroke-linecap="round"><path d="M980 186q-14 26 0 52M1060 186q14 26 0 52"/><path d="M960 174q-22 38 0 76M1080 174q22 38 0 76" opacity=".55"/></g>
+<rect x="996" y="188" width="48" height="48" rx="10" fill="#0d1424" stroke="#fb7185" stroke-width="3"/><circle cx="1020" cy="212" r="8" fill="#fb7185"/>
+<path d="M910 290H1130" stroke="#2a3754" stroke-width="4" stroke-linecap="round"/><path d="M910 290H958" stroke="#fb7185" stroke-width="4" stroke-linecap="round"/><rect x="955" y="275" width="12" height="30" rx="3" fill="#e2e8f0"/>
+<text x="910" y="336" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f8fafc">Constant</text><text x="910" y="363" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Up to 20</text>
+</svg>
