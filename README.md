@@ -48,6 +48,24 @@ The cane runs a small web server on the Raspberry Pi. The glove calls three addr
 
 The code is in one file, [`atomProgram`](atomProgram).
 
+## Design
+
+I drew the first design of the cane in April 2022: a soft grip that vibrates, a keypad for the menu, a speaker, and a body that extends at the push of a button, like an umbrella. The prototype we tested was simpler, and the vibration moved from the handle to the glove.
+
+<img src="docs/design-sketch.png" width="520" alt="Hand-drawn sketches of the cane handle from the front and back, its end with the charging port, and the extended cane.">
+
+## Presentation, poster and brochure
+
+[![Four slides from the presentation](docs/slides.png)](docs/project/presentation.pdf)
+
+- **Presentation:** [PDF](docs/project/presentation.pdf) or [PowerPoint](docs/project/presentation.pptx). The GPS feature in it was planned, but we ran out of time to build it.
+- **Poster:** [PDF](docs/project/poster.pdf)
+- **Brochure:** [PDF](docs/project/brochure.pdf)
+
+<a href="docs/project/poster.pdf"><img src="docs/poster.png" width="380" alt="Project poster with a superhero holding a smart cane"></a>
+
+I drew the superhero for the poster, the brochure and the slides.
+
 ## The rest of the project
 
 - **Face detection:** the cane's camera notices people in the way. Its Python code is in [juliettechesneau/intelligent_blindstick](https://github.com/juliettechesneau/intelligent_blindstick).
