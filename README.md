@@ -56,9 +56,9 @@ The project received an award in the vote of company representatives at the univ
 
 All in Polish.
 
-- [The university's story about the 2022 conference](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html): the team, the award, a word from Comarch and photos of the glove and the cane.
-- [The university, a year later](https://pwr.edu.pl/uczelnia/aktualnosci/studenckie-projekty-dla-przemyslu-12953.html): names the cane among the best projects of the previous year.
-- [The university, on a later conference](https://pwr.edu.pl/uczelnia/aktualnosci/inzynieria-jutra-w-rekach-studentow-14194.html): gives the cane, with its GPS, camera and vibrating glove, as an example from past years.
+- [The university's story in 2022](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html): the team, the award, a word from Comarch and photos of the glove and the cane.
+- [The university in 2023](https://pwr.edu.pl/uczelnia/aktualnosci/studenckie-projekty-dla-przemyslu-12953.html): names the cane among the best projects of the previous year.
+- [The university in 2026](https://pwr.edu.pl/uczelnia/aktualnosci/inzynieria-jutra-w-rekach-studentow-14194.html): gives the cane, with its GPS, camera and vibrating glove, as an example from past years.
 - [MIR, a foundation for blind people](https://mir.org.pl/2022/06/29/inteligentna-laska-dla-niewidomych-czy-kamera-do-wykrywania-upadkow-takie-ciekawe-projekty-realizuja-studenci-politechniki-wroclawskiej/): the university's press release.
 - [The university on LinkedIn](https://pl.linkedin.com/posts/politechnika-wroclawska_poznaj-najlepsze-projekty-zespo%C5%82owe-student%C3%B3w-activity-6947436628374134784-d4Ck): shares the 2022 story.
 
