@@ -1,17 +1,25 @@
-# Direction alert
+# Intelligent Blind Stick: the glove
 
-**A glove that lets a blind person feel how close an obstacle is.** This is part of my graduation project: a smart cane measures the distance, and the glove turns it into vibration on the hand.
+**A glove that lets a blind person feel how close an obstacle is, and on which side.**
+
+It belongs to the Intelligent Blind Stick, our graduation project: a cane that notices obstacles and people, and a glove that turns the warning into vibration. We built it as a team of four at Wrocław University of Science and Technology in the summer semester of 2021/2022, together with the software company Comarch.
+
+<img src="docs/glove.svg" width="100%" alt="Three motors on the glove. Thumb: left. Index finger: front. Little finger: right.">
+
+## Why a glove
+
+Traffic, voices and other sounds already fill a blind person's ears. So the glove uses touch: three small motors sit on the thumb, the index finger and the little finger, and the rhythm shows the distance.
 
 <img src="docs/vibration.svg" width="100%" alt="The closer the obstacle, the stronger the vibration. Over 60: off. Up to 60: low. Up to 30: medium. Up to 20: constant.">
 
-This repo holds the glove's code. It runs on an M5Stack Atom Lite, a tiny ESP32 board.
+This repo holds the glove's code. It runs on an M5Stack Atom Lite, an ESP32 board of only 24 × 24 mm. This version drives one motor from the front distance; the left and right distances are read but not used yet.
 
 ## How it works
 
 ```mermaid
 flowchart LR
   O([Obstacle]) -.-> A
-  A["Smart cane<br/>Raspberry Pi"] -- "distances over WiFi" --> B["Glove<br/>M5Stack Atom Lite"]
+  A["Cane<br/>3 proximity sensors, camera,<br/>Raspberry Pi"] -- "distances over WiFi" --> B["Glove<br/>M5Stack Atom Lite"]
   B --> C["Vibration"]
   B --> D["Status light"]
 ```
@@ -28,7 +36,7 @@ The cane runs a small web server on the Raspberry Pi. The glove calls three addr
 
 | Address | When | Purpose |
 | --- | --- | --- |
-| `/sayConnectedGlove` | once, after joining WiFi | tells the cane that the glove is ready |
+| `/sayConnectedGlove` | once, after joining WiFi | tells the cane that the glove is ready; the cane says "Connected glove" out loud |
 | `/getDistances` | every second or two | returns the distances as JSON: `f` front, `l` left, `r` right |
 | `/sayHello` | when the button is pressed | sends a signal to the cane |
 
@@ -39,3 +47,13 @@ The cane runs a small web server on the Raspberry Pi. The glove calls three addr
 - **Libraries:** M5Atom, Arduino_JSON, and the ESP32 WiFi, HTTPClient and Ticker libraries
 
 The code is in one file, [`atomProgram`](atomProgram).
+
+## The rest of the project
+
+- **Face detection:** the cane's camera notices people in the way. Its Python code is in [juliettechesneau/intelligent_blindstick](https://github.com/juliettechesneau/intelligent_blindstick).
+- **Testing:** a blindfolded teammate walked around the Comarch building with the prototype and could tell where the obstacles were and how close.
+- **Way of working:** Scrum, with weekly sprints planned in Taiga.
+
+## Team
+
+Helin Duygu Uçar, Ankit Yadav, Juliette Chesneau-Snella and Pedro Díaz Padilla. Supervised by Jakub Klikowski, in collaboration with Comarch.
