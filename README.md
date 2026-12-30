@@ -54,13 +54,11 @@ The project received an award in the vote of company representatives at the univ
 
 ## In the news
 
-All in Polish.
-
-- [The university's story in 2022](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html): the team, the award, a word from Comarch and photos of the glove and the cane.
-- [The university in 2023](https://pwr.edu.pl/uczelnia/aktualnosci/studenckie-projekty-dla-przemyslu-12953.html): names the cane among the best projects of the previous year.
-- [The university in 2026](https://pwr.edu.pl/uczelnia/aktualnosci/inzynieria-jutra-w-rekach-studentow-14194.html): gives the cane, with its GPS, camera and vibrating glove, as an example from past years.
-- [MIR, a foundation for blind people](https://mir.org.pl/2022/06/29/inteligentna-laska-dla-niewidomych-czy-kamera-do-wykrywania-upadkow-takie-ciekawe-projekty-realizuja-studenci-politechniki-wroclawskiej/): the university's press release.
-- [The university on LinkedIn](https://pl.linkedin.com/posts/politechnika-wroclawska_poznaj-najlepsze-projekty-zespo%C5%82owe-student%C3%B3w-activity-6947436628374134784-d4Ck): shares the 2022 story.
+- [Comarch on LinkedIn](https://www.linkedin.com/posts/comarch_comarch-comarchpoland-projects-activity-6948562270197063680-UBzy) (in English): describes the cane and says the blind person who tested it found it innovative and very helpful.
+- [The university's story in 2022](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html) (in Polish): the team, the award, a word from Comarch and photos of the glove and the cane.
+- [The university in 2023](https://pwr.edu.pl/uczelnia/aktualnosci/studenckie-projekty-dla-przemyslu-12953.html) (in Polish): names the cane among the best projects of the previous year.
+- [The university in 2026](https://pwr.edu.pl/uczelnia/aktualnosci/inzynieria-jutra-w-rekach-studentow-14194.html) (in Polish): gives the cane, with its GPS, camera and vibrating glove, as an example from past years.
+- [MIR, a foundation for blind people](https://mir.org.pl/2022/06/29/inteligentna-laska-dla-niewidomych-czy-kamera-do-wykrywania-upadkow-takie-ciekawe-projekty-realizuja-studenci-politechniki-wroclawskiej/) (in Polish): the university's press release.
 
 The project began as a topic Comarch proposed, listed among the [2022 topics from companies](https://kpz.pwr.edu.pl/tematy-od-firm-2022/).
 
