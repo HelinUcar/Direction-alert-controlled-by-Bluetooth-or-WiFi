@@ -48,6 +48,10 @@ The cane runs a small web server on the Raspberry Pi. The glove calls three addr
 
 The code is in one file, [`atomProgram`](atomProgram).
 
+## Award
+
+The project received an award in the vote of company representatives at the university's 2022 Team Projects Conference, where students presented more than 20 projects. [Read the university's news story](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html) (in Polish, with photos of the glove and the cane).
+
 ## Design
 
 I drew the first design of the cane in April 2022: a soft grip that vibrates, a keypad for the menu, a speaker, and a body that extends at the push of a button, like an umbrella. The prototype we tested was simpler, and the vibration moved from the handle to the glove.
@@ -58,7 +62,7 @@ I drew the first design of the cane in April 2022: a soft grip that vibrates, a 
 
 [![Four slides from the presentation](docs/slides.png)](docs/project/presentation.pdf)
 
-- **Presentation:** [PDF](docs/project/presentation.pdf) or [PowerPoint](docs/project/presentation.pptx). The GPS feature in it was planned, but we ran out of time to build it.
+- **Presentation:** [PDF](docs/project/presentation.pdf) or [PowerPoint](docs/project/presentation.pptx).
 - **Poster:** [PDF](docs/project/poster.pdf)
 - **Brochure:** [PDF](docs/project/brochure.pdf)
 
@@ -77,6 +81,7 @@ Mr. Marek is blind and a former Computer Science student at Wrocław University 
 
 ## The rest of the project
 
+- **GPS:** the prototype also had a working GPS. Its code is not in this repository.
 - **Face detection:** the cane's camera notices people in the way. Its Python code is in [juliettechesneau/intelligent_blindstick](https://github.com/juliettechesneau/intelligent_blindstick).
 - **Testing:** a blindfolded teammate walked around the Comarch building with the prototype and could tell where the obstacles were and how close.
 - **Way of working:** Scrum, with weekly sprints planned in Taiga.
