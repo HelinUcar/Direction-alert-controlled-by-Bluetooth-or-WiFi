@@ -66,6 +66,15 @@ I drew the first design of the cane in April 2022: a soft grip that vibrates, a 
 
 I drew the superhero for the poster, the brochure and the slides.
 
+## What a user said
+
+<img src="docs/feedback.svg" width="100%" alt="Illustration of a blind person using the cane and the glove, with the quote: You have built a device I dreamed of.">
+
+A former computer science student who is blind tried the cane and the glove. Two more things he told us:
+
+- It should be called an "intelligent assistant", because it is much more than a blind stick.
+- Recognizing doors would be even more useful than recognizing faces.
+
 ## The rest of the project
 
 - **Face detection:** the cane's camera notices people in the way. Its Python code is in [juliettechesneau/intelligent_blindstick](https://github.com/juliettechesneau/intelligent_blindstick).
