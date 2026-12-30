@@ -48,6 +48,10 @@ The cane runs a small web server on the Raspberry Pi. The glove calls three addr
 
 The code is in one file, [`atomProgram`](atomProgram).
 
+## Award
+
+The project received an award in the vote of company representatives at the university's 2022 Team Projects Conference, where students presented more than 20 projects. [Read the university's news story](https://pwr.edu.pl/uczelnia/aktualnosci/poznaj-najlepsze-projekty-zespolowe-studentow-w4-i-w12-12526.html) (in Polish, with photos of the glove and the cane).
+
 ## Design
 
 I drew the first design of the cane in April 2022: a soft grip that vibrates, a keypad for the menu, a speaker, and a body that extends at the push of a button, like an umbrella. The prototype we tested was simpler, and the vibration moved from the handle to the glove.
